@@ -1,6 +1,4 @@
-﻿
-using Advent_of_Code_2026.Helpers;
-using System.Collections.Immutable;
+﻿using Advent_of_Code_2026.Helpers;
 
 namespace Advent_of_Code_2026.Day_01
 {

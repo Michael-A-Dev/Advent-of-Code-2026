@@ -8,6 +8,6 @@ Day1_Part2.Run();
 
 //Console.WriteLine("\nAdvent of Code 2026 - Day 02");
 
-Console.WriteLine("The End");
-Console.WriteLine("Press any key to exit...");
+Console.WriteLine("\nThe End");
+Console.WriteLine("\nPress any key to exit...");
 Console.ReadKey();
