@@ -2,7 +2,7 @@
 
 namespace Advent_of_Code_2026.Day_01
 {
-    internal class D2_Part_02
+    internal class D1_Part_02
     {
         private readonly string[] input = FileHelper.ReadFile("Day_01.txt");
         public void Run()
