@@ -10,8 +10,8 @@ Day1_Part2.Run();
 Console.WriteLine("\nAdvent of Code 2026 - Day 02");
 var Day2_Part1 = new D2_Part_01();
 Day2_Part1.Run();
-//var Day2_Part2 = new D2_Part_02();
-//Day2_Part2.Run();
+var Day2_Part2 = new D2_Part_02();
+Day2_Part2.Run();
 
 Console.WriteLine("\nThe End");
 Console.WriteLine("\nPress any key to exit...");
